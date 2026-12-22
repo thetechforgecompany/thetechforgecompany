@@ -1,16 +1,35 @@
-## Hi there 👋
+# Welcome to TechForge
 
-<!--
-**thetechforgecompany/thetechforgecompany** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Development | AI Engineering | QA Automation**
 
-Here are some ideas to get you started:
+TechForge focuses on building practical, intelligent and scalable software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Do
+
+- AI Agent Development
+- AI-Powered Applications
+- QA Automation and Testing
+- API Automation
+- Full-Stack Web Development
+- SaaS Application Development
+
+## Technology Interests
+
+- Python
+- JavaScript / TypeScript
+- React
+- Node.js
+- Playwright
+- Selenium
+- API Testing
+- Generative AI and LLM Integration
+
+## Projects
+
+I use this GitHub profile to showcase software engineering projects, automation frameworks, AI-powered solutions and practical application development.
+
+## Contact
+
+Email: thetechforgecompany@gmail.com
+
+**TechForge – Building Intelligent Software Solutions.**
